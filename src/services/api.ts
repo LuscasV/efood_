@@ -35,18 +35,18 @@ type PurchasePayload = {
 
 const api = createApi({
   baseQuery: fetchBaseQuery({
-    baseUrl: 'https://fake-api-tau.vercel.app/api/efood'
+    baseUrl: 'https://api-ebac.vercel.app/api/efood/restaurantes'
   }),
   endpoints: (builder) => ({
     getRestaurantSelected: builder.query<Restaurant, string>({
-      query: (id) => `restaurantes/${id}`
+      query: (id) => `/${id}`  // apenas o ID
     }),
     getRestaurants: builder.query<Restaurant[], void>({
-      query: () => 'restaurantes'
+      query: () => ''  // já aponta para /restaurantes
     }),
     purchase: builder.mutation<Resposta, PurchasePayload>({
       query: (body) => ({
-        url: 'checkout',
+        url: '../checkout',  // se a rota de checkout não mudou, use caminho relativo correto
         method: 'POST',
         body
       })

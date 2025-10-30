@@ -1,46 +1,61 @@
-# Getting Started with Create React App
+# 🍔 EFOOD – Aplicativo de Delivery
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+O **EFOOD** é um aplicativo de delivery desenvolvido em **React** com **TypeScript**, que permite ao usuário explorar restaurantes, visualizar seus pratos, adicionar itens ao carrinho e finalizar pedidos com pagamento via **boleto bancário** ou **cartão de crédito**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Tecnologias Utilizadas
 
-### `npm start`
+- ⚛️ **React** – Biblioteca principal para criação da interface  
+- 🧠 **Redux Toolkit / RTK Query** – Gerenciamento de estado global e integração com API  
+- 💅 **Styled Components** – Estilização moderna com CSS-in-JS  
+- 🧭 **React Router DOM** – Roteamento e navegação entre páginas  
+- 🧾 **Formik + Yup** – Manipulação e validação de formulários  
+- 🧰 **TypeScript** – Tipagem estática e melhor manutenção do código  
+- 💳 **React Input Mask** – Máscaras de campos de formulário  
+- ⚡ **Fake API** – Simulação de backend para listagem de restaurantes e pratos  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+---
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 🧩 Funcionalidades
 
-### `npm test`
+- 🍽️ Listagem de **restaurantes disponíveis**
+- 📜 Exibição dos **pratos** de cada restaurante
+- 🛒 **Adição e remoção** de pratos no carrinho
+- 💰 Cálculo automático do **valor total da compra**
+- 🧾 Formulário de **dados pessoais e endereço de entrega**
+- 💳 Escolha da **forma de pagamento** (boleto bancário ou cartão de crédito)
+- ✅ Exibição de **mensagem de agradecimento** após finalizar o pedido
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🧠 Estrutura do Projeto
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+efood/
+├── src/
+│ ├── components/ # Componentes reutilizáveis (Card, Button, etc)
+│ ├── pages/ # Páginas principais (Home, Checkout, etc)
+│ ├── services/ # Configuração da Fake API com RTK Query
+│ ├── store/ # Redux Toolkit (slices e store global)
+│ ├── styles/ # Estilos globais
+│ ├── utils/ # Funções auxiliares
+│ └── assets/ # Imagens e ícones
+├── public/
+└── package.json
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🧪 Como Executar o Projeto
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+### 1️⃣ Clonar o repositório
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+git clone https://github.com/seuusuario/efood.git
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## Instalar as dependências 
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+- npm install
 
-## Learn More
+## Executar o projeto
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+- npm start
